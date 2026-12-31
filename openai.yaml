@@ -1,0 +1,4 @@
+interface:
+  display_name: "一弧成徽 · 连续描线宣传片"
+  short_description: "沿实景轮廓连续勾勒校徽，跨镜头锁定笔迹，完成音乐卡点与片尾落版"
+  default_prompt: "用 $emblem-trace 把我的校徽和校园实景做成连续描线宣传片，先给我最难匹配的三组叠线预览。"
